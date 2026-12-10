@@ -1,0 +1,11 @@
+{
+  "title": "LGUSync",
+  "description": "Helps Filipino citizens find local permit and certificate requirements, fees, and processing details, prepare checklists, and contact their LGU before visiting.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
